@@ -10,7 +10,7 @@ resolver = "2"
 [workspace.dependencies]
 async-openai = { version = "0.41.1", features = ["byot", "chat-completion"] }
 axum = "0.8"
-base64 = "0.22"
+base64 = "0.23"
 dotenvy = "0.15"
 futures = "0.3"
 hmac = "0.12"
